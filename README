@@ -1,0 +1,24 @@
+# VFS Global — Redesign
+
+A two-page redesign of the VFS Global website (Home + Services), built for a frontend internship assessment.
+
+## Stack
+
+- HTML5 / CSS3 / JS
+- Tailwind CSS (CDN, no build step)
+- Lucide icons (CDN)
+
+## Pages
+
+- `index.html` — Home: hero, how it works, services overview, find a center, track application, trust stats, notices
+- `services.html` — Services: detailed service cards, comparison table, FAQ
+
+## Notes
+
+- "Track application" and "Find a center" are simulated with JS (`setTimeout` + hardcoded results) since there's no backend.
+- FAQ uses native `<details>`/`<summary>`, no JS needed for that part.
+- `css/variables.css`, `base.css`, `components.css`, `layout.css` hold shared tokens and the bits not covered by Tailwind.
+
+## Run locally
+
+Just open `index.html` in a browser — no install, no build step.
