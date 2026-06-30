@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VFS Global — Visa & Travel Services</title>
+    <meta name="description"
+        content="Apply for a visa, track your application, and book appointments with VFS Global — trusted by 67 governments worldwide.">
+
+    <!-- Preload critical font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Your CSS (load before Tailwind so Tailwind can override if needed) -->
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/layout.css">
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: '#0A4D6E',
+                        accent: '#E07B39',
+                        dark: '#1A1A2E',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body>
+
+    <!-- Skip link for keyboard users -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- SECTION 1: Navigation -->
+    <header
+        class="sticky top-0 z-50 bg-navy/95 backdrop-blur-md border-b border-white/10 shadow-sm transition-all duration-300">
+        <nav class="bg-navy h-14 flex items-center sticky top-0 z-50">
+            <div class="container flex items-center justify-between">
+
+                <!-- Logo -->
+                <a href="index.html" class="flex items-center gap-2" aria-label="VFS Global home">
+                    <div class="w-7 h-7 bg-accent rounded-md flex items-center justify-center">
+                        <span class="text-white text-xs font-medium">VG</span>
+                    </div>
+                    <span class="text-white font-medium text-sm">VFS Global</span>
+                </a>
+
+                <!-- Desktop nav links (hidden on mobile) -->
+                <div class="hidden md:flex items-center gap-6" id="nav-links">
+                    <a href="index.html#how-it-works"
+                        class="text-white/80 hover:text-white text-sm transition-colors">How to
+                        Apply</a>
+                    <a href="index.html#track"
+                        class="text-white/80 hover:text-white text-sm transition-colors">Track</a>
+                    <a href="services.html"
+                        class="text-white/80 hover:text-white text-sm transition-colors">Services</a>
+                    <a href="index.html#find-center"
+                        class="text-white/80 hover:text-white text-sm transition-colors">Find a
+                        Center</a>
+                </div>
+
+                <!-- CTA + mobile hamburger -->
+                <div class="flex items-center gap-3">
+
+                    <!-- Hamburger button (mobile only) -->
+                    <button class="md:hidden text-white" id="menu-btn" aria-label="Open menu" aria-expanded="false"
+                        aria-controls="mobile-menu">
+                        <i data-lucide="menu" class="w-5 h-5"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mobile menu drawer -->
+            <div id="mobile-menu"
+                class="hidden absolute top-14 left-0 right-0 bg-navy border-t border-white/10 p-4 flex flex-col gap-4 md:hidden">
+                <a href="index.html#how-it-works" class="text-white text-base py-2">How to Apply</a>
+                <a href="index.html#track" class="text-white text-base py-2">Track</a>
+                <a href="services.html" class="text-white text-base py-2">Services</a>
+                <a href="index.html#find-center" class="text-white text-base py-2">Find a Center</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- SECTION 2–8: Main content -->
+    <main id="main-content">
+
+        <!-- Breadcrumb bar -->
+        <section class="bg-gray-100 py-3">
+            <div class="container text-sm text-gray-700">
+                <a href="index.html" class="text-gray-700 hover:font-bold">Home</a> &gt; <span
+                    class="font-bold text-black-500">Services</span>
+            </div>
+        </section>
+
+        <!-- Page header with tab bar -->
+        <section class="bg-[linear-gradient(135deg,#0A4D6E_0%,#0f5d83_45%,#156f95_100%)] py-12 text-white">
+            <div class="container">
+                <div class="grid gap-8 lg:grid-cols-[1.05fr_0.95fr] lg:items-end">
+                    <div>
+                        <p class="mb-3 text-sm font-semibold uppercase tracking-[0.24em] text-orange-200">Visa support,
+                            simplified</p>
+                        <h1 class="text-3xl font-semibold leading-tight sm:text-4xl lg:text-5xl">
+                            Trusted services for every step of your journey
+                        </h1>
+                        <p class="mt-4 max-w-2xl text-base leading-7 text-white/80 sm:text-lg">
+                            From appointment booking to document guidance, our services are designed to make visa
+                            applications clearer, faster, and more confident.
+                        </p>
+                        <div class="mt-6 flex flex-col gap-3 sm:flex-row">
+                            <a href="index.html#find-center" class="btn btn-primary">Find a center</a>
+                            <a href="index.html#track"
+                                class="btn bg-white/10 text-white border border-white/20 hover:bg-white/20">Track
+                                application</a>
+                        </div>
+                    </div>
+
+                    <div class="rounded-3xl border border-white/20 bg-white/10 p-6 backdrop-blur-sm shadow-2xl">
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <p class="text-sm font-medium text-white/70">Most requested</p>
+                                <h2 class="mt-1 text-xl font-semibold">Premium and doorstep support</h2>
+                            </div>
+                            <div class="rounded-full bg-white/15 px-3 py-1 text-sm font-medium text-white">Popular</div>
+                        </div>
+                        <div class="mt-6 grid gap-3 sm:grid-cols-2">
+                            <div class="rounded-2xl bg-white/15 p-4">
+                                <p class="text-sm font-semibold">Premium lounge</p>
+                                <p class="mt-1 text-sm text-white/70">Submit your visa application in a private lounge
+                                    with priority service and complimentary refreshments.</p>
+                            </div>
+                            <div class="rounded-2xl bg-white/15 p-4">
+                                <p class="text-sm font-semibold">Doorstep visa service</p>
+                                <p class="mt-1 text-sm text-white/70">We collect your documents and biometrics from your
+                                    location and return your passport to you.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Six smaller service cards in a grid -->
+        <section class="bg-gray-50 py-12">
+            <div class="container">
+                <h2 class="text-2xl font-bold mb-8">More Services</h2>
+                <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+                    <div
+                        class="rounded-2xl border border-gray-200 bg-white p-6 text-center transition hover:border-accent hover:shadow-md">
+                        <h3 class="text-lg font-semibold">Form filling</h3>
+                        <p class="mt-2 text-sm text-gray-600">Expert staff complete your application form accurately to
+                            reduce the risk of rejection due to errors or omissions.</p>
+                    </div>
+                    <div
+                        class="rounded-2xl border border-gray-200 bg-white p-6 text-center transition hover:border-accent hover:shadow-md">
+                        <h3 class="text-lg font-semibold">SMS & email alerts</h3>
+                        <p class="mt-2 text-sm text-gray-600">Get timely updates on your application status via SMS and
+                            email.</p>
+                    </div>
+                    <div
+                        class="rounded-2xl border border-gray-200 bg-white p-6 text-center transition hover:border-accent hover:shadow-md">
+                        <h3 class="text-lg font-semibold">Courier return</h3>
+                        <p class="mt-2 text-sm text-gray-600">Have your documents and visa returned to you via courier
+                            service.</p>
+                    </div>
+                    <div
+                        class="rounded-2xl border border-gray-200 bg-white p-6 text-center transition hover:border-accent hover:shadow-md">
+                        <h3 class="text-lg font-semibold">Biometric Services</h3>
+                        <p class="mt-2 text-sm text-gray-600">Complete your biometric enrollment with ease at our
+                            centers.</p>
+                    </div>
+                    <div
+                        class="rounded-2xl border border-gray-200 bg-white p-6 text-center transition hover:border-accent hover:shadow-md">
+                        <h3 class="text-lg font-semibold">Travel insurance</h3>
+                        <p class="mt-2 text-sm text-gray-600">Get protection for your trip with our comprehensive travel
+                            insurance options.</p>
+                    </div>
+                    <div
+                        class="rounded-2xl border border-gray-200 bg-white p-6 text-center transition hover:border-accent hover:shadow-md">
+                        <h3 class="text-lg font-semibold">Document check</h3>
+                        <p class="mt-2 text-sm text-gray-600">Ensure all your documents meet the requirements before
+                            submission.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Comparison table -->
+        <section class="bg-white py-12">
+            <div class="container">
+                <div class="max-w-3xl mb-8">
+                    <p class="text-accent text-sm font-semibold uppercase tracking-[0.2em] mb-2">Choose the right option
+                    </p>
+                    <h2 class="text-2xl font-bold text-gray-900">Quick feature comparison</h2>
+                    <p class="mt-3 text-gray-600 leading-7">Not sure which services to add? Here's a quick comparison to help you decide.</p>
+                </div>
+
+                <div class="overflow-hidden rounded-2xl border border-gray-200 shadow-sm">
+                    <table class="min-w-full divide-y divide-gray-200 text-left">
+                        <thead class="bg-gray-50">
+                            <tr>
+                                <th class="px-4 py-4 text-sm font-semibold text-gray-700">Feature</th>
+                                <th class="px-4 py-4 text-sm font-semibold text-gray-700">Standard</th>
+                                <th class="px-4 py-4 text-sm font-semibold text-gray-700">Premium Lounge</th>
+                                <th class="px-4 py-4 text-sm font-semibold text-gray-700">Doorstep</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-gray-200 bg-white">
+                            <tr>
+                                <td class="px-4 py-4 text-sm font-medium text-gray-900">Appointment booking</td>
+                                <td class="px-4 py-4 text-center text-sm text-green-600 font-semibold">✓</td>
+                                <td class="px-4 py-4 text-center text-sm text-green-600 font-semibold">✓</td>
+                                <td class="px-4 py-4 text-center text-sm text-green-600 font-semibold">✓</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-4 text-sm font-medium text-gray-900">Priority service</td>
+                                <td class="px-4 py-4 text-center text-sm text-red-500 font-semibold">✕</td>
+                                <td class="px-4 py-4 text-center text-sm text-green-600 font-semibold">✓</td>
+                                <td class="px-4 py-4 text-center text-sm text-red-500 font-semibold">✕</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-4 text-sm font-medium text-gray-900">Private lounge access</td>
+                                <td class="px-4 py-4 text-center text-sm text-red-500 font-semibold">✕</td>
+                                <td class="px-4 py-4 text-center text-sm text-green-600 font-semibold">✓</td>
+                                <td class="px-4 py-4 text-center text-sm text-red-500 font-semibold">✕</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-4 text-sm font-medium text-gray-900">Document pickup & return</td>
+                                <td class="px-4 py-4 text-center text-sm text-red-500 font-semibold">✕</td>
+                                <td class="px-4 py-4 text-center text-sm text-red-500 font-semibold">✕</td>
+                                <td class="px-4 py-4 text-center text-sm text-green-600 font-semibold">✓</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-4 text-sm font-medium text-gray-900">Best for</td>
+                                <td class="px-4 py-4 text-sm text-gray-600">Basic support</td>
+                                <td class="px-4 py-4 text-sm text-gray-600">Comfort & speed</td>
+                                <td class="px-4 py-4 text-sm text-gray-600">Maximum convenience</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ accordion -->
+        <section class="bg-gray-50 py-12">
+            <div class="container max-w-3xl">
+                <p class="text-accent text-sm font-semibold uppercase tracking-[0.2em] mb-2">FAQ</p>
+                <h2 class="text-2xl font-bold text-gray-900 mb-6">Frequently asked questions</h2>
+
+                <div class="space-y-4">
+                    <details
+                        class="group rounded-lg border border-gray-200 bg-white p-4 transition hover:border-accent hover:shadow-md">
+                        <summary class="flex cursor-pointer items-center justify-between text-gray-900">
+                            <span>What is the difference between standard and premium services?</span>
+                            <i data-lucide="chevron-down"
+                                class="ml-1 h-4 w-4 text-gray-400 group-open:rotate-180 transition-transform"></i>
+                        </summary>
+                        <p class="mt-2 text-sm text-gray-600">Standard services include basic appointment booking and
+                            document submission, while premium services offer priority processing, lounge access, and
+                            additional support options.</p>
+                    </details>
+
+                    <details
+                        class="group rounded-lg border border-gray-200 bg-white p-4 transition hover:border-accent hover:shadow-md">
+                        <summary class="flex cursor-pointer items-center justify-between text-gray-900">
+                            <span>How do I book a doorstep service?</span>
+                            <i data-lucide="chevron-down"
+                                class="ml-1 h-4 w-4 text-gray-400 group-open:rotate-180 transition-transform"></i>
+                        </summary>
+                        <p class="mt-2 text-sm text-gray-600">To book a doorstep service, visit our website, select the
+                            doorstep option, and provide your address and preferred time for document pickup. Our team
+                            will contact you to confirm the appointment.</p>
+                    </details>
+
+                    <details
+                        class="group rounded-lg border border-gray-200 bg-white p-4 transition hover:border-accent hover:shadow-md">
+                        <summary class="flex cursor-pointer items-center justify-between text-gray-900">
+                            <span>Are there any additional fees for premium services?</span>
+                            <i data-lucide="chevron-down"
+                                class="ml-1 h-4 w-4 text-gray-400 group-open:rotate-180 transition-transform"></i>
+                        </summary>
+                        <p class="mt-2 text-sm text-gray-600">Yes, premium services may have additional fees associated
+                            with them. Please refer to our pricing page for detailed information on all applicable
+                            charges.</p>
+                    </details>
+                    <details
+                        class="group rounded-lg border border-gray-200 bg-white p-4 transition hover:border-accent hover:shadow-md">
+                        <summary class="flex cursor-pointer items-center justify-between text-gray-900">
+                            <span>Can I upgrade my service after booking?</span>
+                            <i data-lucide="chevron-down"
+                                class="ml-1 h-4 w-4 text-gray-400 group-open:rotate-180 transition-transform"></i>
+                        </summary>
+                        <p class="mt-2 text-sm text-gray-600">Yes, you can upgrade your service after booking by
+                            contacting our customer support team. They will assist you in upgrading to a premium
+                            service if available.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+
+    </main>
+
+    <!-- SECTION 9: Footer -->
+    <footer class="bg-dark text-white">
+        <div class="container py-10">
+
+            <!-- Top row -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 pb-8 border-b border-white/10">
+
+                <!-- Brand -->
+                <div class="col-span-2 md:col-span-1">
+                    <div class="flex items-center gap-2 mb-3">
+                        <div class="w-7 h-7 bg-accent rounded-md flex items-center justify-center">
+                            <span class="text-white text-xs font-medium">VG</span>
+                        </div>
+                        <span class="font-medium text-sm">VFS Global</span>
+                    </div>
+                    <p class="text-white/50 text-xs leading-relaxed max-w-[180px]">
+                        Trusted by 67 governments across 153 countries worldwide.
+                    </p>
+                </div>
+
+                <!-- Services -->
+                <div>
+                    <p class="text-white/40 text-[11px] font-medium uppercase tracking-widest mb-3">Services</p>
+
+                    <p class="text-white/70"> vist our services at <a href="services.html"
+                            class=" underline hover:text-white text-sm transition-colors">Services</a> </p>
+                </div>
+
+                <!-- Support -->
+                <div>
+                    <p class="text-white/40 text-[11px] font-medium uppercase tracking-widest mb-3">Support</p>
+                    <ul class="space-y-2">
+                        <li><a href="index.html#find-center"
+                                class="text-white/70 hover:text-white text-sm transition-colors">Help
+                                center</a>
+                        </li>
+                        <li><a href="index.html#find-center"
+                                class="text-white/70 hover:text-white text-sm transition-colors">Find
+                                a
+                                center</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact us -->
+                <div>
+                    <p class="text-white/40 text-[11px] font-medium uppercase tracking-widest mb-3">Contact us</p>
+                    <ul class="space-y-2">
+                        <li>
+                            <p class="text-white/70 hover:text-white text-sm transition-colors"> Email: info@vfs.com</p>
+                        </li>
+                        <li>
+                            <p class="text-white/70 hover:text-white text-sm transition-colors"> Phone: +1 234 567 890
+                            </p>
+                        </li>
+                        <li>
+                            <p class="text-white/70 hover:text-white text-sm transition-colors"> Address: 123 Main
+                                Street, City, Country</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Bottom row -->
+            <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 pt-6">
+                <p class="text-white/30 text-xs">© 2025 VFS Global Services. All rights reserved.</p>
+                <div class="flex items-center gap-4">
+                    <a href="#" class="text-white/40 hover:text-white/70 text-xs transition-colors">Privacy policy</a>
+                    <a href="#" class="text-white/40 hover:text-white/70 text-xs transition-colors">Terms of use</a>
+                    <a href="#" class="text-white/40 hover:text-white/70 text-xs transition-colors">Accessibility</a>
+                </div>
+            </div>
+
+        </div>
+    </footer>
+
+    <!-- Icons (renders after page load) -->
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+    <script src="js/main.js"></script>
+    <script>lucide.createIcons();</script>
+
+</body>
+
+</html>
