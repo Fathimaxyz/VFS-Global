@@ -18,35 +18,6 @@ if (menuBtn && mobileMenu) {
   });
 }
 
-// 2. FAQ accordion (In Services page)
-document.querySelectorAll('.faq-question').forEach(btn => {
-  btn.addEventListener('click', () => {
-    const item = btn.closest('.faq-item');
-    const answer = item.querySelector('.faq-answer');
-    const isOpen = !answer.classList.contains('hidden');
-
-    // Close all
-    document.querySelectorAll('.faq-answer').forEach(a => a.classList.add('hidden'));
-    document.querySelectorAll('.faq-question').forEach(b => b.setAttribute('aria-expanded', 'false'));
-
-    // Open this one (if it was closed)
-    if (!isOpen) {
-      answer.classList.remove('hidden');
-      btn.setAttribute('aria-expanded', 'true');
-    }
-  });
-});
-
-// // 3. Scroll-fade animation (progressive enhancement)
-// const observer = new IntersectionObserver((entries) => {
-//   entries.forEach(entry => {
-//     if (entry.isIntersecting) {
-//       entry.target.classList.add('visible');
-//     }
-//   });
-// }, { threshold: 0.1 });
-
-// document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
 
 // home page track application
 function trackApplication() {
